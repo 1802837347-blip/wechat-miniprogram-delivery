@@ -1,0 +1,6 @@
+interface:
+  display_name: "小程序开发交付标准"
+  short_description: "检查并补齐微信小程序研发交付质量"
+  default_prompt: "使用 $小程序开发交付标准 检查这个微信小程序是否达到研发交付标准，并按阻断问题、交付风险、优化建议给出或完成修复。"
+policy:
+  allow_implicit_invocation: true
